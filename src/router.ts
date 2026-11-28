@@ -6,6 +6,5 @@ export const router = createRouter({
   routes: [
     { path: '/', component: HomeView },
     { path: '/candidate/:id?', component: () => import('@/views/PlaceholderView.vue'), props: { title: 'Applicant details' } },
-    { path: '/users', component: () => import('@/views/PlaceholderView.vue'), props: { title: 'Users' } },
   ],
 })

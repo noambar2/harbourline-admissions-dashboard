@@ -8,8 +8,6 @@ import TestRoleToggle from './TestRoleToggle.vue'
 
 const TABS = [
   { to: '/', label: 'Home' },
-  { to: '/candidate', label: 'Applicant details' },
-  { to: '/users', label: 'Users' },
 ]
 
 const query = ref('')
