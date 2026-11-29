@@ -35,13 +35,6 @@ watch(query, (q) => {
 
 <template>
   <nav class="navbar">
-    <RouterLink to="/" class="logo" aria-label="Harbourline University Admissions, home">
-      <svg class="mark" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
-        <rect width="24" height="24" rx="6" fill="currentColor" />
-        <path d="M7.5 6v12M16.5 6v12M7.5 12h9" stroke="#fff" stroke-width="2.4" stroke-linecap="round" />
-      </svg>
-      <span>Harbourline University</span>
-    </RouterLink>
     <ul class="tabs">
       <li v-for="tab in TABS" :key="tab.to">
         <RouterLink :to="tab.to" class="tab" active-class="" exact-active-class="active">{{ tab.label }}</RouterLink>
@@ -75,16 +68,6 @@ watch(query, (q) => {
   position: sticky;
   top: 0;
   z-index: 40;
-}
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  white-space: nowrap;
-  font-size: 20px;
-  font-weight: 700;
-  color: var(--main-blue);
-  text-decoration: none;
 }
 .tabs {
   display: flex;
